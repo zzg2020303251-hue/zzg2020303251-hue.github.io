@@ -69,6 +69,59 @@
       backdrop-filter: blur(8px);
     }
 
+}
+
+    /* top alert ticker */
+    .ticker {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(8, 0, 0, 0.92);
+      border-bottom: 1px solid rgba(255, 59, 74, 0.45);
+      padding: 8px 0;
+      margin: 0 calc((100% - 100vw) / 2);
+      padding-left: max(4vw, calc((100vw - 1120px) / 2));
+      padding-right: max(4vw, calc((100vw - 1120px) / 2));
+      backdrop-filter: blur(8px);
+    }
+
+    .arch {
+      margin: 10px 0 8px;
+      padding: 22px 18px 20px;
+      border: 1px solid rgba(0, 229, 255, 0.28);
+      background: rgba(8, 14, 20, 0.75);
+      position: relative;
+      box-shadow: 0 0 40px rgba(0, 229, 255, 0.06);
+    }
+    
+    .arch::before,
+    .arch::after {
+      content: "";
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      border: 2px solid #00e5ff;
+    }
+    
+    .arch::before {
+      top: -1px;
+      left: -1px;
+      border-right: none;
+      border-bottom: none;
+    }
+    
+    .arch::after {
+      right: -1px;
+      bottom: -1px;
+      border-left: none;
+      border-top: none;
+    }
+    
+    .arch-head {
+    
     .alert {
       flex: 0 0 auto;
       color: var(--red);
@@ -537,6 +590,51 @@
       </aside>
     </header>
 
+    <section id="architecture">
+      <div class="section-label">SYSTEM MAP</div>
+      <h2>具身智能技术架构</h2>
+      <p class="section-desc">按技术本质划分：能力来源并列两条路线，再进入系统通信，最后落到仿真与真机。</p>
+    
+      <div class="arch">
+        <div class="arch-head">
+          <div class="kicker">ARCHITECTURE · EMBODIED AI</div>
+          <div class="hint">学 / 算 并列 → 连 → 跑</div>
+        </div>
+    
+        <div class="arch-grid">
+          <div class="arch-side">能力来源</div>
+    
+          <div class="arch-pair">
+            <div class="arch-card">
+              <div class="tag">LEARN</div>
+              <h3>数据驱动（学）</h3>
+              <p>模仿学习、强化学习、世界模型、多模态大模型。从数据里出能力。</p>
+            </div>
+            <div class="arch-card">
+              <div class="tag">COMPUTE</div>
+              <h3>经典算法（算）</h3>
+              <p>运动学/动力学、滤波估计、规划、PID/LQR/MPC、SLAM。用模型与规则来算。</p>
+            </div>
+          </div>
+    
+          <div class="arch-flow">
+            <div class="arch-arrow"></div>
+            <div class="arch-node">
+              <div class="tag">CONNECT</div>
+              <h3>ROS 2（连）</h3>
+              <p>节点、话题、服务、TF、生命周期。把模块连成可运行系统。</p>
+            </div>
+            <div class="arch-arrow"></div>
+            <div class="arch-node">
+              <div class="tag">DEPLOY</div>
+              <h3>仿真 / 真机（跑）</h3>
+              <p>仿真验证、Sim2Real、传感器驱动集成、实机调试与工程落地。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
     <section id="notes">
       <div class="section-label">NOTE ARCHIVE</div>
       <h2>最近笔记</h2>
