@@ -52,7 +52,6 @@
       padding: 0 0 72px;
     }
 
-    /* top alert ticker */
     .ticker {
       position: sticky;
       top: 0;
@@ -69,59 +68,6 @@
       backdrop-filter: blur(8px);
     }
 
-}
-
-    /* top alert ticker */
-    .ticker {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      background: rgba(8, 0, 0, 0.92);
-      border-bottom: 1px solid rgba(255, 59, 74, 0.45);
-      padding: 8px 0;
-      margin: 0 calc((100% - 100vw) / 2);
-      padding-left: max(4vw, calc((100vw - 1120px) / 2));
-      padding-right: max(4vw, calc((100vw - 1120px) / 2));
-      backdrop-filter: blur(8px);
-    }
-
-    .arch {
-      margin: 10px 0 8px;
-      padding: 22px 18px 20px;
-      border: 1px solid rgba(0, 229, 255, 0.28);
-      background: rgba(8, 14, 20, 0.75);
-      position: relative;
-      box-shadow: 0 0 40px rgba(0, 229, 255, 0.06);
-    }
-    
-    .arch::before,
-    .arch::after {
-      content: "";
-      position: absolute;
-      width: 14px;
-      height: 14px;
-      border: 2px solid #00e5ff;
-    }
-    
-    .arch::before {
-      top: -1px;
-      left: -1px;
-      border-right: none;
-      border-bottom: none;
-    }
-    
-    .arch::after {
-      right: -1px;
-      bottom: -1px;
-      border-left: none;
-      border-top: none;
-    }
-    
-    .arch-head {
-    
     .alert {
       flex: 0 0 auto;
       color: var(--red);
@@ -149,7 +95,6 @@
       to { transform: translateX(-50%); }
     }
 
-    /* nav */
     .nav {
       display: flex;
       justify-content: space-between;
@@ -191,7 +136,6 @@
       box-shadow: 0 0 16px rgba(0, 229, 255, 0.15);
     }
 
-    /* hero */
     .hero {
       display: grid;
       grid-template-columns: 1.35fr 0.9fr;
@@ -284,7 +228,6 @@
       background: rgba(0, 229, 255, 0.08);
     }
 
-    /* frame panel */
     .panel {
       position: relative;
       background: var(--panel);
@@ -354,41 +297,6 @@
       margin-bottom: 16px;
     }
 
-    .slogan {
-      width: 100%;
-      text-align: center;
-      padding: 56px 16px 40px;
-      margin-top: 48px;
-      border-top: 1px solid rgba(0, 229, 255, 0.35);
-      box-shadow: 0 -12px 40px rgba(0, 229, 255, 0.06);
-    }
-
-    .slogan-title {
-      margin: 0 0 14px;
-      font-size: clamp(22px, 4vw, 34px);
-      font-weight: 700;
-      color: #00e5ff;
-      letter-spacing: 0.08em;
-      text-shadow:
-        0 0 8px rgba(0, 229, 255, 0.55),
-        0 0 24px rgba(0, 229, 255, 0.35);
-    }
-
-    .slogan-sub {
-      margin: 0 0 18px;
-      color: rgba(143, 163, 184, 0.85);
-      font-size: 13px;
-      letter-spacing: 0.18em;
-    }
-
-    .slogan-en {
-      margin: 0;
-      color: rgba(111, 130, 150, 0.55);
-      font-size: 11px;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-    }
-    
     .stats {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -424,7 +332,6 @@
       line-height: 1.8;
     }
 
-    /* sections */
     section {
       padding: 34px 0 10px;
     }
@@ -445,6 +352,174 @@
       color: var(--muted);
       margin-bottom: 18px;
       max-width: 40em;
+    }
+
+    .arch {
+      margin: 10px 0 8px;
+      padding: 22px 18px 20px;
+      border: 1px solid rgba(0, 229, 255, 0.28);
+      background: rgba(8, 14, 20, 0.75);
+      position: relative;
+      box-shadow: 0 0 40px rgba(0, 229, 255, 0.06);
+    }
+
+    .arch::before,
+    .arch::after {
+      content: "";
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      border: 2px solid #00e5ff;
+    }
+
+    .arch::before {
+      top: -1px;
+      left: -1px;
+      border-right: none;
+      border-bottom: none;
+    }
+
+    .arch::after {
+      right: -1px;
+      bottom: -1px;
+      border-left: none;
+      border-top: none;
+    }
+
+    .arch-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .arch-head .kicker {
+      color: #00e5ff;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+    }
+
+    .arch-head .hint {
+      color: #8fa3b8;
+      font-size: 12px;
+    }
+
+    .arch-grid {
+      display: grid;
+      grid-template-columns: 110px 1fr;
+      gap: 14px 18px;
+      align-items: stretch;
+    }
+
+    .arch-side {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      border: 1px solid rgba(255, 59, 74, 0.45);
+      color: #ff8a93;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      padding: 12px 8px;
+      background: rgba(255, 59, 74, 0.06);
+    }
+
+    .arch-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .arch-card {
+      border: 1px solid rgba(0, 229, 255, 0.28);
+      background: rgba(0, 229, 255, 0.04);
+      padding: 14px 14px 12px;
+      min-height: 96px;
+    }
+
+    .arch-card .tag {
+      display: inline-block;
+      margin-bottom: 8px;
+      color: #00e5ff;
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      border: none;
+      background: transparent;
+      padding: 0;
+    }
+
+    .arch-card h3 {
+      margin: 0 0 6px;
+      font-size: 18px;
+      color: #eef5ff;
+    }
+
+    .arch-card p {
+      margin: 0;
+      color: #8fa3b8;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .arch-flow {
+      grid-column: 1 / -1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0;
+    }
+
+    .arch-arrow {
+      width: 2px;
+      height: 22px;
+      background: linear-gradient(180deg, rgba(0, 229, 255, 0.15), #00e5ff);
+      position: relative;
+      margin: 2px 0;
+    }
+
+    .arch-arrow::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: -1px;
+      width: 8px;
+      height: 8px;
+      border-right: 2px solid #00e5ff;
+      border-bottom: 2px solid #00e5ff;
+      transform: translateX(-50%) rotate(45deg);
+    }
+
+    .arch-node {
+      width: min(520px, 100%);
+      border: 1px solid rgba(0, 229, 255, 0.35);
+      background: rgba(0, 229, 255, 0.05);
+      padding: 14px 16px;
+      text-align: center;
+    }
+
+    .arch-node .tag {
+      display: block;
+      margin-bottom: 6px;
+      color: #00e5ff;
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      border: none;
+      background: transparent;
+      padding: 0;
+    }
+
+    .arch-node h3 {
+      margin: 0 0 4px;
+      font-size: 17px;
+    }
+
+    .arch-node p {
+      margin: 0;
+      color: #8fa3b8;
+      font-size: 13px;
     }
 
     .cards {
@@ -509,6 +584,41 @@
 
     footer b { color: var(--cyan); font-weight: 600; }
 
+    .slogan {
+      width: 100%;
+      text-align: center;
+      padding: 56px 16px 40px;
+      margin-top: 48px;
+      border-top: 1px solid rgba(0, 229, 255, 0.35);
+      box-shadow: 0 -12px 40px rgba(0, 229, 255, 0.06);
+    }
+
+    .slogan-title {
+      margin: 0 0 14px;
+      font-size: clamp(22px, 4vw, 34px);
+      font-weight: 700;
+      color: #00e5ff;
+      letter-spacing: 0.08em;
+      text-shadow:
+        0 0 8px rgba(0, 229, 255, 0.55),
+        0 0 24px rgba(0, 229, 255, 0.35);
+    }
+
+    .slogan-sub {
+      margin: 0 0 18px;
+      color: rgba(143, 163, 184, 0.85);
+      font-size: 13px;
+      letter-spacing: 0.18em;
+    }
+
+    .slogan-en {
+      margin: 0;
+      color: rgba(111, 130, 150, 0.55);
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
     @media (max-width: 860px) {
       .hero {
         grid-template-columns: 1fr;
@@ -519,6 +629,10 @@
       .cards { grid-template-columns: 1fr; }
 
       .stats { grid-template-columns: 1fr; }
+
+      .arch-grid { grid-template-columns: 1fr; }
+
+      .arch-pair { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -539,6 +653,7 @@
     <nav class="nav">
       <a class="logo" href="#">ZZG // NOTES</a>
       <div class="nav-links">
+        <a href="#architecture">架构</a>
         <a href="#notes">笔记</a>
         <a href="#about">关于</a>
         <a class="nav-cta" href="#notes">开始阅读</a>
@@ -594,16 +709,16 @@
       <div class="section-label">SYSTEM MAP</div>
       <h2>具身智能技术架构</h2>
       <p class="section-desc">按技术本质划分：能力来源并列两条路线，再进入系统通信，最后落到仿真与真机。</p>
-    
+
       <div class="arch">
         <div class="arch-head">
           <div class="kicker">ARCHITECTURE · EMBODIED AI</div>
           <div class="hint">学 / 算 并列 → 连 → 跑</div>
         </div>
-    
+
         <div class="arch-grid">
           <div class="arch-side">能力来源</div>
-    
+
           <div class="arch-pair">
             <div class="arch-card">
               <div class="tag">LEARN</div>
@@ -616,7 +731,7 @@
               <p>运动学/动力学、滤波估计、规划、PID/LQR/MPC、SLAM。用模型与规则来算。</p>
             </div>
           </div>
-    
+
           <div class="arch-flow">
             <div class="arch-arrow"></div>
             <div class="arch-node">
@@ -634,7 +749,7 @@
         </div>
       </div>
     </section>
-    
+
     <section id="notes">
       <div class="section-label">NOTE ARCHIVE</div>
       <h2>最近笔记</h2>
@@ -667,7 +782,7 @@
       <div class="section-label">ABOUT</div>
       <h2>关于这个站</h2>
       <div class="about-box">
-        <p>简洁清楚的作为一个我的个人空间，存储记录我对一些技术，主要是具身智能方面技术的整理、理解和想法，。</p>
+        <p>简洁清楚的作为一个我的个人空间，存储记录我对一些技术，主要是具身智能方面技术的整理、理解和想法。</p>
         <p>你现在看到的是第一版骨架：首页结构、导航和笔记入口。后续会继续加文章页、分类和更完整的内容。</p>
       </div>
     </section>
