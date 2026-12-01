@@ -301,6 +301,40 @@
       margin-bottom: 16px;
     }
 
+    .slogan {
+      text-align: center;
+      padding: 56px 16px 40px;
+      margin-top: 48px;
+      border-top: 1px solid rgba(0, 229, 255, 0.35);
+      box-shadow: 0 -12px 40px rgba(0, 229, 255, 0.06);
+    }
+
+    .slogan-title {
+      margin: 0 0 14px;
+      font-size: clamp(22px, 4vw, 34px);
+      font-weight: 700;
+      color: #00e5ff;
+      letter-spacing: 0.08em;
+      text-shadow:
+        0 0 8px rgba(0, 229, 255, 0.55),
+        0 0 24px rgba(0, 229, 255, 0.35);
+    }
+
+    .slogan-sub {
+      margin: 0 0 18px;
+      color: rgba(143, 163, 184, 0.85);
+      font-size: 13px;
+      letter-spacing: 0.18em;
+    }
+
+    .slogan-en {
+      margin: 0;
+      color: rgba(111, 130, 150, 0.55);
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+    
     .stats {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -540,8 +574,11 @@
     </section>
 
     <footer>
-      <div>© 2026 · <b>zzg2020303251-hue.github.io</b></div>
-      <div>ALL SYSTEMS NOMINAL</div>
+      <section class="slogan">
+        <h2 class="slogan-title">我们塑造未来，我们守护秩序</h2>
+        <p class="slogan-sub">算法与建模 · 控制与仿真 · 工程复盘 · 学习方法</p>
+        <p class="slogan-en">ZZG NOTES — PERSONAL KNOWLEDGE SYSTEM — WE SHAPE TOMORROW</p>
+      </section>
     </footer>
   </div>
 </body>
