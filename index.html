@@ -1,11 +1,152 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <title>我的个人网页</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>技术理解记录与分享</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --panel: #171d25;
+      --text: #e8edf2;
+      --muted: #9aa7b5;
+      --line: #2a3441;
+      --accent: #3d8bfd;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background:
+        radial-gradient(1200px 500px at 10% -10%, #1a2740 0%, transparent 55%),
+        radial-gradient(900px 400px at 90% 0%, #152033 0%, transparent 50%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    .wrap {
+      width: min(880px, 92%);
+      margin: 0 auto;
+      padding: 64px 0 80px;
+    }
+
+    header {
+      margin-bottom: 48px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+      font-size: 14px;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(28px, 5vw, 42px);
+      line-height: 1.25;
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+
+    .lead {
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 36em;
+    }
+
+    nav {
+      display: flex;
+      gap: 18px;
+      margin-top: 22px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 14px;
+      border-bottom: 1px solid transparent;
+      padding-bottom: 2px;
+    }
+
+    nav a:hover { border-bottom-color: var(--accent); color: var(--accent); }
+
+    section { margin-bottom: 40px; }
+
+    h2 {
+      font-size: 18px;
+      margin-bottom: 14px;
+      font-weight: 600;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 12px;
+    }
+
+    .card a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .card a:hover { color: var(--accent); }
+
+    .card p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 6px;
+    }
+
+    footer {
+      margin-top: 56px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
 </head>
 <body>
-  <h1>你好，这是我的主页</h1>
-  <p>技术理解记录和分享</p>
+  <div class="wrap">
+    <header>
+      <div class="brand">PERSONAL NOTES</div>
+      <h1>技术理解记录与分享</h1>
+      <p class="lead">把学过的方法、踩过的坑和想清楚的问题记下来，方便以后回顾，也方便别人参考。</p>
+      <nav>
+        <a href="#notes">笔记</a>
+        <a href="#about">关于</a>
+      </nav>
+    </header>
+
+    <section id="notes">
+      <h2>最近笔记</h2>
+      <div class="card">
+        <a href="#">示例：我是怎么理解 XXX 的</a>
+        <p>用一两句话写这篇在讲什么。之后你可以改成真实文章链接。</p>
+      </div>
+      <div class="card">
+        <a href="#">示例：一次排查问题的记录</a>
+        <p>现象、原因、解决办法。适合写技术复盘。</p>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>关于这个站</h2>
+      <div class="card">
+        <p>这里是我自己维护的个人网页，用来记录技术理解与学习过程。内容会持续更新。</p>
+      </div>
+    </section>
+
+    <footer>© 2026 · zzg2020303251-hue.github.io</footer>
+  </div>
 </body>
 </html>
